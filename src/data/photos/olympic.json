@@ -1,6 +1,367 @@
 {
   "park": "olympic",
-  "generatedAt": "2026-09-01T23:52:08.335Z",
+  "generatedAt": "2026-12-10T03:51:27.529Z",
   "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/hero.jpg",
-  "photos": []
+  "photos": [
+    {
+      "filename": "IMG_4444.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4444.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4444.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T02:07:01.000Z"
+    },
+    {
+      "filename": "IMG_4453.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4453.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4453.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T02:19:55.000Z"
+    },
+    {
+      "filename": "IMG_4469.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4469.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4469.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T03:02:57.000Z"
+    },
+    {
+      "filename": "IMG_4480.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4480.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4480.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T18:47:21.000Z"
+    },
+    {
+      "filename": "IMG_4485.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4485.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4485.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T18:53:31.000Z"
+    },
+    {
+      "filename": "IMG_4653.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4653.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4653.jpg",
+      "width": 2689,
+      "height": 3676,
+      "dateTaken": "2021-08-02T18:55:04.000Z"
+    },
+    {
+      "filename": "IMG_4490.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4490.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4490.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T18:56:47.000Z"
+    },
+    {
+      "filename": "IMG_4496.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4496.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4496.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T19:15:59.000Z"
+    },
+    {
+      "filename": "IMG_4498.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4498.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4498.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T19:16:30.000Z"
+    },
+    {
+      "filename": "IMG_4503.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4503.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4503.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T19:18:42.000Z"
+    },
+    {
+      "filename": "IMG_4668.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4668.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4668.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T19:21:34.000Z"
+    },
+    {
+      "filename": "IMG_4508.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4508.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4508.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T19:25:21.000Z"
+    },
+    {
+      "filename": "IMG_4514.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4514.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4514.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T19:57:54.000Z"
+    },
+    {
+      "filename": "IMG_4515.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4515.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4515.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T20:03:16.000Z"
+    },
+    {
+      "filename": "IMG_4517.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4517.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4517.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T20:05:57.000Z"
+    },
+    {
+      "filename": "IMG_4521.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4521.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4521.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T20:10:41.000Z"
+    },
+    {
+      "filename": "IMG_4523.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4523.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4523.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T20:33:11.000Z"
+    },
+    {
+      "filename": "IMG_4528.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4528.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4528.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T20:57:25.000Z"
+    },
+    {
+      "filename": "IMG_4541.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4541.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4541.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T22:12:46.000Z"
+    },
+    {
+      "filename": "IMG_4545.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4545.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4545.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T22:28:56.000Z"
+    },
+    {
+      "filename": "IMG_4547.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4547.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4547.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T22:30:48.000Z"
+    },
+    {
+      "filename": "IMG_4699.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4699.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4699.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T22:31:29.000Z"
+    },
+    {
+      "filename": "IMG_4702.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4702.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4702.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T22:40:56.000Z"
+    },
+    {
+      "filename": "IMG_4550.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4550.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4550.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-02T22:49:33.000Z"
+    },
+    {
+      "filename": "IMG_4552.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4552.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4552.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-02T23:49:12.000Z"
+    },
+    {
+      "filename": "IMG_4579.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4579.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4579.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T18:53:48.000Z"
+    },
+    {
+      "filename": "IMG_4584.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4584.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4584.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-03T19:04:44.000Z"
+    },
+    {
+      "filename": "IMG_4589.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4589.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4589.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:07:52.000Z"
+    },
+    {
+      "filename": "IMG_4592.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4592.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4592.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:08:33.000Z"
+    },
+    {
+      "filename": "IMG_4599.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4599.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4599.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:16:46.000Z"
+    },
+    {
+      "filename": "IMG_4600.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4600.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4600.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:17:21.000Z"
+    },
+    {
+      "filename": "IMG_4605.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4605.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4605.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:19:01.000Z"
+    },
+    {
+      "filename": "IMG_4667.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4667.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4667.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:20:49.000Z"
+    },
+    {
+      "filename": "IMG_4678.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4678.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4678.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:26:06.000Z"
+    },
+    {
+      "filename": "IMG_4680.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4680.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4680.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:27:28.000Z"
+    },
+    {
+      "filename": "IMG_4682.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4682.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4682.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:31:52.000Z"
+    },
+    {
+      "filename": "IMG_4684.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4684.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4684.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:33:59.000Z"
+    },
+    {
+      "filename": "IMG_4687.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4687.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4687.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:36:16.000Z"
+    },
+    {
+      "filename": "IMG_4688.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4688.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4688.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-08-03T19:36:49.000Z"
+    },
+    {
+      "filename": "IMG_4695.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4695.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4695.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:41:23.000Z"
+    },
+    {
+      "filename": "IMG_4698.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4698.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4698.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-03T19:42:33.000Z"
+    },
+    {
+      "filename": "DYLA0078.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/DYLA0078.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/DYLA0078.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-04T22:21:42.000Z"
+    },
+    {
+      "filename": "IMG_5085.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_5085.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_5085.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-05T00:34:27.000Z"
+    },
+    {
+      "filename": "IMG_4796.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4796.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4796.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-05T00:38:30.000Z"
+    },
+    {
+      "filename": "IMG_4797.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/IMG_4797.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/olympic/thumbs/IMG_4797.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-08-05T00:39:43.000Z"
+    }
+  ]
 }
