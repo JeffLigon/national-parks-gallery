@@ -1,6 +1,239 @@
 {
   "park": "carlsbad-caverns",
-  "generatedAt": "2026-09-01T23:52:08.331Z",
-  "hero": null,
-  "photos": []
+  "generatedAt": "2026-12-10T02:27:05.093Z",
+  "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/hero.jpg",
+  "photos": [
+    {
+      "filename": "PA090210.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090210.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090210.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T15:21:45.000Z"
+    },
+    {
+      "filename": "PA090217.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090217.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090217.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:12:49.000Z"
+    },
+    {
+      "filename": "PA090220.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090220.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090220.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:13:33.000Z"
+    },
+    {
+      "filename": "PA090232.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090232.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090232.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:18:37.000Z"
+    },
+    {
+      "filename": "PA090252.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090252.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090252.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:25:28.000Z"
+    },
+    {
+      "filename": "PA090262.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090262.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090262.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:29:00.000Z"
+    },
+    {
+      "filename": "PA090265.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090265.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090265.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:30:35.000Z"
+    },
+    {
+      "filename": "PA090299.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090299.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090299.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T16:56:37.000Z"
+    },
+    {
+      "filename": "PA090306.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090306.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090306.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:01:11.000Z"
+    },
+    {
+      "filename": "PA090311.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090311.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090311.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2017-10-09T17:03:36.000Z"
+    },
+    {
+      "filename": "PA090333.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090333.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090333.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:20:18.000Z"
+    },
+    {
+      "filename": "PA090341.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090341.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090341.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:26:22.000Z"
+    },
+    {
+      "filename": "PA090360.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090360.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090360.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:43:22.000Z"
+    },
+    {
+      "filename": "PA090367.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090367.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090367.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:45:21.000Z"
+    },
+    {
+      "filename": "PA090372.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/PA090372.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/PA090372.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2017-10-09T17:49:53.000Z"
+    },
+    {
+      "filename": "IMG_7487.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7487.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7487.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T20:40:28.000Z"
+    },
+    {
+      "filename": "IMG_7494.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7494.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7494.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2022-03-08T20:55:40.000Z"
+    },
+    {
+      "filename": "IMG_7485.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7485.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7485.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T20:58:03.000Z"
+    },
+    {
+      "filename": "IMG_7499.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7499.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7499.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T21:01:36.000Z"
+    },
+    {
+      "filename": "IMG_1824.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_1824.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_1824.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T21:05:27.000Z"
+    },
+    {
+      "filename": "IMG_7537.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7537.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7537.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:08:21.000Z"
+    },
+    {
+      "filename": "IMG_7543.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7543.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7543.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:11:27.000Z"
+    },
+    {
+      "filename": "IMG_7544.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7544.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7544.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:11:50.000Z"
+    },
+    {
+      "filename": "IMG_7550.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7550.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7550.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:15:51.000Z"
+    },
+    {
+      "filename": "IMG_7554.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7554.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7554.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:18:34.000Z"
+    },
+    {
+      "filename": "IMG_7558.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7558.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7558.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:28:06.000Z"
+    },
+    {
+      "filename": "IMG_7564.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7564.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7564.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:46:46.000Z"
+    },
+    {
+      "filename": "IMG_7567.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7567.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7567.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:50:55.000Z"
+    },
+    {
+      "filename": "IMG_7571.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/IMG_7571.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/carlsbad-caverns/thumbs/IMG_7571.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-03-08T22:53:36.000Z"
+    }
+  ]
 }
