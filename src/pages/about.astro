@@ -1,24 +1,113 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+
+
+
+const visits = [
+  { slug: "grand-canyon", name: "Grand Canyon", location: "Arizona", years: [2013] },
+  { slug: "yellowstone", name: "Yellowstone", location: "Wyoming", years: [2014] },
+  { slug: "grand-teton", name: "Grand Teton", location: "Wyoming", years: [2014] },
+  { slug: "hot-springs", name: "Hot Springs", location: "Arkansas", years: [2016, 2020] },
+  { slug: "rocky-mountain", name: "Rocky Mountain", location: "Colorado", years: [2016], note: "CJ" },
+  { slug: "yosemite", name: "Yosemite", location: "California", years: [2017] },
+  { slug: "guadalupe", name: "Guadalupe Mountains", location: "Texas", years: [2017, 2022] },
+  { slug: "carlsbad-caverns", name: "Carlsbad Caverns", location: "New Mexico", years: [2017, 2022] },
+  { slug: "crater-lake", name: "Crater Lake", location: "Oregon", years: [2018], note: "CJ" },
+  { slug: "smoky-mountains", name: "Great Smoky Mountains", location: "Tennessee", years: [2019], note: "CJ" },
+  { slug: "olympic", name: "Olympic", location: "Washington", years: [2021] },
+  { slug: "virgin-islands", name: "Virgin Islands", location: "U.S. Virgin Islands", years: [2021], note: "CJ" },
+  { slug: "mount-rainier", name: "Mount Rainier", location: "Washington", years: [2022] },
+  { slug: "north-cascades", name: "North Cascades", location: "Washington", years: [2023] },
+  { slug: "glacier-bay", name: "Glacier Bay", location: "Alaska", years: [2025] },
+];
+const manifests = import.meta.glob<{ default: { hero: string | null; photos: { filename: string; thumb: string }[] } }>(
+  "../data/photos/*.json",
+  { eager: true },
+);
+const signFiles: Record<string, string[]> = {
+  "grand-canyon": ["P8012175.jpg"],
+  yellowstone: ["IMG_5508.jpg", "P7230123.jpg"],
+  "hot-springs": ["IMG_1206.jpg", "IMG_1204.jpg"],
+  yosemite: ["IMG_8195.jpg"],
+  guadalupe: ["IMG_7375.jpg", "IMG_4279.jpg"],
+  "carlsbad-caverns": ["PA090210.jpg", "IMG_7485.jpg"],
+  "crater-lake": ["IMG_4085.jpg", "IMG_3849.jpg"],
+  "smoky-mountains": ["IMG_8918.jpg"],
+  olympic: ["IMG_4444.jpg"],
+};
+const galleryFor = (slug: string) => manifests[`../data/photos/${slug}.json`]?.default;
+const signPhoto = (slug: string, filename: string) => {
+  const photo = galleryFor(slug)?.photos.find((entry) => entry.filename === filename);
+  if (!photo) throw new Error(`Missing About photo: ${slug}/${filename}`);
+  return photo.thumb;
+};
+
+const primaryPhotos = visits.flatMap(({ slug }) => {
+  const filename = signFiles[slug]?.[0];
+  const src = filename ? signPhoto(slug, filename) : galleryFor(slug)?.hero;
+  return src ? [src] : [];
+});
+const extraSigns = visits.flatMap(({ slug }) =>
+  (signFiles[slug]?.slice(1) ?? []).map((filename) => signPhoto(slug, filename)),
+);
+const snapshots = [...primaryPhotos, ...extraSigns].slice(0, 15);
 ---
 
-<Layout>
-  <h1>About This Project</h1>
-  <p>This is my About page. It now uses the shared layout.</p>
-  <p>Here is a list of all the national parks I have visited:</p>
-  <p>1 - Grand Canyon - 2013</p>
-  <p>2 - Yellowstone - 2014</p>
-  <p>3 - Grand Teton - 2014</p>
-  <p>4 - Hot Springs - 2016 and 2020</p>
-  <p>5 - Rocky Mountain - 2016 - CJ</p>
-  <p>6 - Yosemite - 2017</p>
-  <p>7 - Guadalupe - 2017 and 2022</p>
-  <p>8 - Carlsbad Caverns - 2017 and 2022</p>
-  <p>9 - Crater Lake - 2018 - CJ</p>
-  <p>10 - Smoky Mountains - 2019 - CJ</p>
-  <p>11 - Olympic - 2021</p>
-  <p>12 - Virgin Islands - 2021 - CJ</p>
-  <p>13 - Mount Rainer - 2022</p>
-  <p>14 - North Cascades - 2023</p>
-  <p>15 - Glacier Bay - 2025</p>
+<Layout title="About Jeff | National Parks Gallery">
+  <section class="container about">
+    <header class="about-intro">
+    <div><h1>About this gallery</h1>
+    <p>Hi, I’m Jeff Ligon. This site brings together my photos and stories from visits to U.S. national parks.</p></div>
+      <div class="photo-pile" aria-hidden="true">
+        {[snapshots.slice(0, 8), snapshots.slice(8)].map((row) => (
+          <div class="snapshots" style={`--photo-count: ${row.length}`}>
+            {row.map((photo, index) => <img src={photo} alt="" width="138" height="108" style={`position: relative; z-index: ${15 - index - (row.length === 8 ? 0 : 8)}`} />)}
+          </div>
+        ))}
+      </div>
+    </header>
+
+    <h2>Parks I’ve visited <span>({visits.length})</span></h2>
+    <table>
+      <thead><tr><th scope="col">Park</th><th scope="col">Visit years</th></tr></thead>
+      <tbody>
+        {visits.map((visit) => (
+          <tr>
+            <th scope="row"><a href={`/parks/${visit.slug}/`}>{visit.name}</a><span class="location">{visit.location}</span></th>
+            <td>{visit.years.join(" & ")}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
 </Layout>
+
+<style>
+  .about { max-width: 48rem; padding-block: 2rem; }
+  h1, h2 { color: var(--color-green); font-family: var(--font-heading); }
+  h1 { margin: 0 0 .5rem; font-size: clamp(1.65rem, 5vw, 2.1rem); }
+  p { margin: 0 0 1.4rem; }
+  h2 { margin: 0 0 .55rem; font-size: 1.15rem; }
+  h2 span { font-family: var(--font-body); font-weight: 400; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: .3rem .65rem; }
+  thead { background: var(--color-green); color: white; }
+  tbody th { font-weight: 600; }
+  tbody tr { border-bottom: 1px solid #d9ddcf; }
+  tbody tr:nth-child(odd) { background: #fffdf6; }
+  td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  a { color: var(--color-green); text-underline-offset: .16em; }
+  .location { margin-left: .55rem; color: #555f53; font-size: .85em; font-weight: 400; }
+  .about-intro { display: block; padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px dashed #aeb8a6; }
+  .about-intro p { margin: 0; }
+  .photo-pile { margin-top: .9rem; padding: .45rem .55rem; width: min(68rem, calc(100vw - 4rem)); margin-inline: calc((100% - min(68rem, 100vw - 4rem)) / 2); }
+  .snapshots { display: flex;  }
+  .snapshots + .snapshots { margin: -.45rem 0 0 1.1rem; }
+  .snapshots img { width: min(138px, 20%); flex: none; height: auto; aspect-ratio: 138 / 108; object-fit: cover; background: #fffdf6; border: 4px solid #fffdf6; box-shadow: 0 3px 9px #273d2833; transform: rotate(-7deg); }
+  .snapshots img + img { margin-left: min(-.375rem, calc((100% - var(--photo-count) * min(138px, 20%)) / (var(--photo-count) - 1))); }
+  .snapshots img:nth-child(even) { transform: rotate(7deg); }
+  tbody tr:hover, tbody tr:focus-within { background: #e9eddf; }
+  @media (max-width: 560px) {
+    .location { display: none; }
+  }
+</style>
