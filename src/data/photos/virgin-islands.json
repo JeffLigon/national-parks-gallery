@@ -1,6 +1,383 @@
 {
   "park": "virgin-islands",
-  "generatedAt": "2026-09-01T23:52:08.335Z",
-  "hero": null,
-  "photos": []
+  "generatedAt": "2026-12-14T04:04:32.423Z",
+  "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/hero.jpg",
+  "photos": [
+    {
+      "filename": "IMG_6209.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_6209.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_6209.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T21:05:01.000Z"
+    },
+    {
+      "filename": "IMG_5173.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5173.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5173.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T21:10:07.000Z"
+    },
+    {
+      "filename": "IMG_5175.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5175.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5175.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-09-04T21:26:03.000Z"
+    },
+    {
+      "filename": "IMG_5177.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5177.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5177.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2021-09-04T21:26:39.000Z"
+    },
+    {
+      "filename": "IMG_6212.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_6212.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_6212.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T21:38:29.000Z"
+    },
+    {
+      "filename": "IMG_5182.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5182.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5182.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:11:23.000Z"
+    },
+    {
+      "filename": "IMG_5183.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5183.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5183.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:11:43.000Z"
+    },
+    {
+      "filename": "P9040012.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9040012.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9040012.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:27:48.000Z"
+    },
+    {
+      "filename": "P9040014.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9040014.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9040014.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:28:15.000Z"
+    },
+    {
+      "filename": "P9040017.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9040017.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9040017.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:28:23.000Z"
+    },
+    {
+      "filename": "P9040065.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9040065.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9040065.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-04T22:48:15.000Z"
+    },
+    {
+      "filename": "IMG_5186.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5186.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5186.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T00:34:43.000Z"
+    },
+    {
+      "filename": "IMG_5187.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5187.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5187.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T00:51:13.000Z"
+    },
+    {
+      "filename": "IMG_5189.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5189.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5189.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T00:52:50.000Z"
+    },
+    {
+      "filename": "IMG_5204.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5204.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5204.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T21:52:06.000Z"
+    },
+    {
+      "filename": "IMG_5205.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5205.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5205.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T21:52:59.000Z"
+    },
+    {
+      "filename": "IMG_5213.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5213.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5213.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T22:05:33.000Z"
+    },
+    {
+      "filename": "IMG_5214.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5214.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5214.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T22:05:42.000Z"
+    },
+    {
+      "filename": "P9050125.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9050125.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9050125.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-05T22:34:08.000Z"
+    },
+    {
+      "filename": "IMG_5216.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5216.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5216.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T00:56:24.000Z"
+    },
+    {
+      "filename": "IMG_5219.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5219.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5219.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T01:12:19.000Z"
+    },
+    {
+      "filename": "IMG_5231.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5231.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5231.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T20:01:27.000Z"
+    },
+    {
+      "filename": "IMG_6577.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_6577.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_6577.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T20:02:05.000Z"
+    },
+    {
+      "filename": "IMG_6583.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_6583.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_6583.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T20:27:44.000Z"
+    },
+    {
+      "filename": "IMG_5239.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5239.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5239.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T21:06:23.000Z"
+    },
+    {
+      "filename": "IMG_5242.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5242.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5242.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T21:17:05.000Z"
+    },
+    {
+      "filename": "IMG_6598.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_6598.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_6598.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T21:17:59.000Z"
+    },
+    {
+      "filename": "IMG_5250.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5250.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5250.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T21:40:20.000Z"
+    },
+    {
+      "filename": "IMG_5251.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5251.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5251.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-06T21:40:27.000Z"
+    },
+    {
+      "filename": "IMG_5258.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5258.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5258.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T01:05:11.000Z"
+    },
+    {
+      "filename": "P9070154.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070154.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070154.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T18:05:06.000Z"
+    },
+    {
+      "filename": "P9070163.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070163.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070163.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T18:11:07.000Z"
+    },
+    {
+      "filename": "P9070164.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070164.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070164.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T18:11:28.000Z"
+    },
+    {
+      "filename": "P9070173.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070173.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070173.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T18:15:38.000Z"
+    },
+    {
+      "filename": "P9070196.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070196.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070196.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T18:42:46.000Z"
+    },
+    {
+      "filename": "P9070242.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/P9070242.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/P9070242.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-07T19:32:52.000Z"
+    },
+    {
+      "filename": "IMG_5287.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5287.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5287.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T13:09:29.000Z"
+    },
+    {
+      "filename": "IMG_5311.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5311.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5311.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T19:48:33.000Z"
+    },
+    {
+      "filename": "IMG_5320.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5320.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5320.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T20:04:00.000Z"
+    },
+    {
+      "filename": "IMG_5321.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5321.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5321.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T20:09:17.000Z"
+    },
+    {
+      "filename": "IMG_5322.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5322.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5322.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T20:09:24.000Z"
+    },
+    {
+      "filename": "IMG_5327.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5327.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5327.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-08T20:16:08.000Z"
+    },
+    {
+      "filename": "IMG_5330.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5330.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5330.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-09T00:28:23.000Z"
+    },
+    {
+      "filename": "IMG_5352.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5352.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5352.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-09T20:14:56.000Z"
+    },
+    {
+      "filename": "IMG_5358.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5358.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5358.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-09T20:24:16.000Z"
+    },
+    {
+      "filename": "IMG_5368.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5368.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5368.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-09T20:31:53.000Z"
+    },
+    {
+      "filename": "IMG_5409.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/IMG_5409.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/virgin-islands/thumbs/IMG_5409.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2021-09-09T21:46:37.000Z"
+    }
+  ]
 }
