@@ -1,6 +1,439 @@
 {
   "park": "mount-rainier",
-  "generatedAt": "2026-09-01T23:52:08.334Z",
-  "hero": null,
-  "photos": []
+  "generatedAt": "2026-12-16T04:16:24.919Z",
+  "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/hero.jpg",
+  "photos": [
+    {
+      "filename": "IMG_9879.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9879.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9879.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T20:57:37.000Z"
+    },
+    {
+      "filename": "IMG_9880.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9880.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9880.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T21:14:36.000Z"
+    },
+    {
+      "filename": "IMG_9882.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9882.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9882.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T21:15:31.000Z"
+    },
+    {
+      "filename": "IMG_8792.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_8792.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_8792.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:10:45.000Z"
+    },
+    {
+      "filename": "IMG_9890.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9890.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9890.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:13:11.000Z"
+    },
+    {
+      "filename": "IMG_9893.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9893.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9893.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:20:27.000Z"
+    },
+    {
+      "filename": "IMG_9897.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9897.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9897.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:29:53.000Z"
+    },
+    {
+      "filename": "IMG_9899.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9899.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9899.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:31:01.000Z"
+    },
+    {
+      "filename": "IMG_9903.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9903.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9903.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T22:33:03.000Z"
+    },
+    {
+      "filename": "IMG_9915.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9915.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9915.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T23:00:01.000Z"
+    },
+    {
+      "filename": "IMG_9917.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9917.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9917.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-07-31T23:01:32.000Z"
+    },
+    {
+      "filename": "IMG_9924.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9924.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9924.jpg",
+      "width": 2316,
+      "height": 3088,
+      "dateTaken": "2022-07-31T23:11:39.000Z"
+    },
+    {
+      "filename": "IMG_9977.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_9977.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_9977.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T16:12:49.000Z"
+    },
+    {
+      "filename": "IMG_0001.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0001.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0001.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T16:58:30.000Z"
+    },
+    {
+      "filename": "DSC08231.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/DSC08231.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/DSC08231.jpg",
+      "width": 3840,
+      "height": 2560,
+      "dateTaken": "2022-08-01T17:05:00.000Z"
+    },
+    {
+      "filename": "IMG_0008.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0008.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0008.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:11:24.000Z"
+    },
+    {
+      "filename": "IMG_0011.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0011.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0011.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:14:25.000Z"
+    },
+    {
+      "filename": "IMG_0014.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0014.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0014.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:18:11.000Z"
+    },
+    {
+      "filename": "IMG_0015.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0015.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0015.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:24:10.000Z"
+    },
+    {
+      "filename": "IMG_0018.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0018.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0018.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:25:16.000Z"
+    },
+    {
+      "filename": "IMG_0021.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0021.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0021.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:26:14.000Z"
+    },
+    {
+      "filename": "IMG_0028.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0028.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0028.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:39:43.000Z"
+    },
+    {
+      "filename": "IMG_0031.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0031.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0031.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:43:24.000Z"
+    },
+    {
+      "filename": "IMG_0033.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0033.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0033.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T17:45:56.000Z"
+    },
+    {
+      "filename": "DSC0E8239.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/DSC0E8239.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/DSC0E8239.jpg",
+      "width": 3840,
+      "height": 2882,
+      "dateTaken": "2022-08-01T18:25:50.000Z"
+    },
+    {
+      "filename": "IMG_0050.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0050.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0050.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T18:55:55.000Z"
+    },
+    {
+      "filename": "IMG_0052.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0052.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0052.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T18:58:50.000Z"
+    },
+    {
+      "filename": "IMG_0053.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0053.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0053.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2022-08-01T19:07:20.000Z"
+    },
+    {
+      "filename": "IMG_0055.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0055.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0055.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:16:51.000Z"
+    },
+    {
+      "filename": "IMG_0058.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0058.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0058.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:21:36.000Z"
+    },
+    {
+      "filename": "IMG_0061.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0061.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0061.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:25:25.000Z"
+    },
+    {
+      "filename": "IMG_0065.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0065.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0065.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:33:08.000Z"
+    },
+    {
+      "filename": "IMG_0067.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0067.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0067.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:38:40.000Z"
+    },
+    {
+      "filename": "IMG_0072.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0072.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0072.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T19:44:04.000Z"
+    },
+    {
+      "filename": "IMG_0076.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0076.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0076.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T20:14:21.000Z"
+    },
+    {
+      "filename": "IMG_0078.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0078.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0078.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T20:26:24.000Z"
+    },
+    {
+      "filename": "IMG_0088.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0088.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0088.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T21:00:36.000Z"
+    },
+    {
+      "filename": "IMG_0090.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0090.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0090.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-01T21:10:03.000Z"
+    },
+    {
+      "filename": "IMG_0094.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0094.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0094.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2022-08-01T21:13:59.000Z"
+    },
+    {
+      "filename": "IMG_0096.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0096.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0096.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2022-08-01T21:15:15.000Z"
+    },
+    {
+      "filename": "IMG_0098.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0098.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0098.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2022-08-01T21:15:35.000Z"
+    },
+    {
+      "filename": "IMG_0132.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0132.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0132.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T16:54:13.000Z"
+    },
+    {
+      "filename": "IMG_0154.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0154.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0154.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T17:48:03.000Z"
+    },
+    {
+      "filename": "IMG_0156.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0156.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0156.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T17:55:33.000Z"
+    },
+    {
+      "filename": "IMG_0163.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0163.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0163.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T18:29:13.000Z"
+    },
+    {
+      "filename": "IMG_0172.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0172.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0172.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T18:40:09.000Z"
+    },
+    {
+      "filename": "IMG_0184.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0184.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0184.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T18:55:31.000Z"
+    },
+    {
+      "filename": "IMG_0186.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0186.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0186.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T18:56:53.000Z"
+    },
+    {
+      "filename": "IMG_0192.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0192.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0192.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T19:18:33.000Z"
+    },
+    {
+      "filename": "IMG_0193.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0193.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0193.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T19:42:02.000Z"
+    },
+    {
+      "filename": "IMG_0195.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0195.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0195.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T19:52:10.000Z"
+    },
+    {
+      "filename": "IMG_0203.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0203.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0203.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T19:58:04.000Z"
+    },
+    {
+      "filename": "IMG_0204.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0204.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0204.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T19:58:36.000Z"
+    },
+    {
+      "filename": "IMG_0210.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/IMG_0210.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/mount-rainier/thumbs/IMG_0210.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2022-08-02T20:01:25.000Z"
+    }
+  ]
 }
