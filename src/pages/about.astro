@@ -69,10 +69,11 @@ const snapshots = [...primaryPhotos, ...extraSigns].slice(0, 15);
 
     <h2>Parks I’ve visited <span>({visits.length})</span></h2>
     <table>
-      <thead><tr><th scope="col">Park</th><th scope="col">Visit years</th></tr></thead>
+      <thead><tr><th scope="col" aria-label="Number">#</th><th scope="col">Park</th><th scope="col">Visit years</th></tr></thead>
       <tbody>
-        {visits.map((visit) => (
+        {visits.map((visit, index) => (
           <tr>
+            <td class="visit-number">{index + 1}</td>
             <th scope="row"><a href={`/parks/${visit.slug}/`}>{visit.name}</a><span class="location">{visit.location}</span></th>
             <td>{visit.years.join(" & ")}</td>
           </tr>
@@ -93,6 +94,7 @@ const snapshots = [...primaryPhotos, ...extraSigns].slice(0, 15);
   th, td { text-align: left; padding: .3rem .65rem; }
   thead { background: var(--color-green); color: white; }
   tbody th { font-weight: 600; }
+  .visit-number { width: 2.5rem; color: var(--color-green); font-weight: 600; font-variant-numeric: tabular-nums; }
   tbody tr { border-bottom: 1px solid #d9ddcf; }
   tbody tr:nth-child(odd) { background: #fffdf6; }
   td { white-space: nowrap; font-variant-numeric: tabular-nums; }
