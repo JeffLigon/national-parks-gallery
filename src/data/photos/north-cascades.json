@@ -1,6 +1,343 @@
 {
   "park": "north-cascades",
-  "generatedAt": "2026-09-01T23:52:08.334Z",
-  "hero": null,
-  "photos": []
+  "generatedAt": "2026-12-17T02:41:20.985Z",
+  "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/hero.jpg",
+  "photos": [
+    {
+      "filename": "IMG_3548.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3548.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3548.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T01:33:46.000Z"
+    },
+    {
+      "filename": "IMG_3550.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3550.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3550.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T01:35:04.000Z"
+    },
+    {
+      "filename": "IMG_5518.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_5518.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_5518.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T02:19:19.000Z"
+    },
+    {
+      "filename": "IMG_5519.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_5519.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_5519.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T02:19:43.000Z"
+    },
+    {
+      "filename": "IMG_3561.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3561.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3561.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T02:23:35.000Z"
+    },
+    {
+      "filename": "IMG_3579.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3579.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3579.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T19:58:35.000Z"
+    },
+    {
+      "filename": "IMG_3586.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3586.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3586.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T20:42:19.000Z"
+    },
+    {
+      "filename": "IMG_3592.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3592.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3592.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:34:59.000Z"
+    },
+    {
+      "filename": "IMG_3596.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3596.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3596.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:37:04.000Z"
+    },
+    {
+      "filename": "IMG_3598.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3598.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3598.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:38:46.000Z"
+    },
+    {
+      "filename": "IMG_3602.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3602.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3602.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:40:13.000Z"
+    },
+    {
+      "filename": "IMG_3614.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3614.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3614.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:42:27.000Z"
+    },
+    {
+      "filename": "IMG_3620.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3620.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3620.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T21:51:42.000Z"
+    },
+    {
+      "filename": "IMG_3627.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3627.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3627.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T22:48:27.000Z"
+    },
+    {
+      "filename": "IMG_3629.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3629.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3629.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T22:48:55.000Z"
+    },
+    {
+      "filename": "IMG_3630.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3630.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3630.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T22:49:45.000Z"
+    },
+    {
+      "filename": "IMG_3631.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3631.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3631.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-01T22:50:02.000Z"
+    },
+    {
+      "filename": "IMG_3635.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3635.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3635.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-02T00:01:24.000Z"
+    },
+    {
+      "filename": "IMG_3637.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3637.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3637.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-02T00:09:17.000Z"
+    },
+    {
+      "filename": "IMG_3641.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3641.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3641.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2023-07-02T00:34:11.000Z"
+    },
+    {
+      "filename": "IMG_3642.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3642.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3642.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-02T00:42:39.000Z"
+    },
+    {
+      "filename": "SS003018.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003018.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003018.jpg",
+      "width": 3840,
+      "height": 2560,
+      "dateTaken": "2023-07-02T20:15:16.000Z"
+    },
+    {
+      "filename": "SS003032.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003032.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003032.jpg",
+      "width": 3015,
+      "height": 2009,
+      "dateTaken": "2023-07-02T21:29:21.000Z"
+    },
+    {
+      "filename": "SS003035.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003035.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003035.jpg",
+      "width": 3015,
+      "height": 2009,
+      "dateTaken": "2023-07-02T21:29:22.000Z"
+    },
+    {
+      "filename": "SS003041.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003041.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003041.jpg",
+      "width": 3840,
+      "height": 2560,
+      "dateTaken": "2023-07-02T21:29:24.000Z"
+    },
+    {
+      "filename": "SS003044.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003044.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003044.jpg",
+      "width": 3840,
+      "height": 2560,
+      "dateTaken": "2023-07-02T21:29:26.000Z"
+    },
+    {
+      "filename": "SS003053.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/SS003053.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/SS003053.jpg",
+      "width": 3840,
+      "height": 2560,
+      "dateTaken": "2023-07-02T21:29:30.000Z"
+    },
+    {
+      "filename": "IMG_3655.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3655.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3655.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:30:50.000Z"
+    },
+    {
+      "filename": "IMG_3660.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3660.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3660.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:33:57.000Z"
+    },
+    {
+      "filename": "IMG_3661.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3661.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3661.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:34:45.000Z"
+    },
+    {
+      "filename": "IMG_3662.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3662.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3662.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:35:02.000Z"
+    },
+    {
+      "filename": "IMG_3664.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3664.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3664.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:37:32.000Z"
+    },
+    {
+      "filename": "IMG_3668.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3668.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3668.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:37:52.000Z"
+    },
+    {
+      "filename": "IMG_3673.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3673.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3673.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T19:38:09.000Z"
+    },
+    {
+      "filename": "IMG_3678.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3678.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3678.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T20:26:38.000Z"
+    },
+    {
+      "filename": "EDMK7893.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/EDMK7893.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/EDMK7893.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T21:07:56.000Z"
+    },
+    {
+      "filename": "GOBL4114.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/GOBL4114.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/GOBL4114.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T21:12:51.000Z"
+    },
+    {
+      "filename": "IMG_3689.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3689.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3689.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T21:20:27.000Z"
+    },
+    {
+      "filename": "IMG_3691.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3691.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3691.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T21:55:42.000Z"
+    },
+    {
+      "filename": "IMG_3692.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3692.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3692.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T21:57:49.000Z"
+    },
+    {
+      "filename": "IMG_3700.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3700.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3700.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T22:28:03.000Z"
+    },
+    {
+      "filename": "IMG_3702.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/IMG_3702.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/north-cascades/thumbs/IMG_3702.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2023-07-03T23:13:38.000Z"
+    }
+  ]
 }
