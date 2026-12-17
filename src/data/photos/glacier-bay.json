@@ -1,6 +1,223 @@
 {
   "park": "glacier-bay",
-  "generatedAt": "2026-09-01T23:52:08.334Z",
-  "hero": null,
-  "photos": []
+  "generatedAt": "2026-12-17T03:07:39.129Z",
+  "hero": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/hero.jpg",
+  "photos": [
+    {
+      "filename": "IMG_9128.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9128.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9128.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2025-06-25T06:02:24.000Z"
+    },
+    {
+      "filename": "IMG_9131.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9131.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9131.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:44:50.000Z"
+    },
+    {
+      "filename": "IMG_9132.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9132.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9132.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:44:54.000Z"
+    },
+    {
+      "filename": "IMG_9133.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9133.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9133.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:48:52.000Z"
+    },
+    {
+      "filename": "IMG_9134.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9134.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9134.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:48:58.000Z"
+    },
+    {
+      "filename": "IMG_9135.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9135.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9135.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:52:41.000Z"
+    },
+    {
+      "filename": "IMG_9136.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9136.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9136.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T15:52:46.000Z"
+    },
+    {
+      "filename": "IMG_9140.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9140.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9140.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T16:41:17.000Z"
+    },
+    {
+      "filename": "IMG_9141.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9141.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9141.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T16:41:32.000Z"
+    },
+    {
+      "filename": "CLK0E4435.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/CLK0E4435.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/CLK0E4435.jpg",
+      "width": 3840,
+      "height": 2877,
+      "dateTaken": "2025-06-25T16:54:16.000Z"
+    },
+    {
+      "filename": "IMG_9147.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9147.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9147.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:08:46.000Z"
+    },
+    {
+      "filename": "IMG_9148.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9148.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9148.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:09:08.000Z"
+    },
+    {
+      "filename": "IMG_9149.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9149.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9149.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:09:12.000Z"
+    },
+    {
+      "filename": "IMG_9150.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9150.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9150.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:18:51.000Z"
+    },
+    {
+      "filename": "IMG_E9153.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_E9153.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_E9153.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:19:53.000Z"
+    },
+    {
+      "filename": "CLK0E4521.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/CLK0E4521.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/CLK0E4521.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:30:59.000Z"
+    },
+    {
+      "filename": "IMG_8671.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_8671.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_8671.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:33:25.000Z"
+    },
+    {
+      "filename": "IMG_9156.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9156.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9156.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:35:12.000Z"
+    },
+    {
+      "filename": "IMG_9157.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9157.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9157.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T17:39:59.000Z"
+    },
+    {
+      "filename": "CLK0E4571.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/CLK0E4571.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/CLK0E4571.jpg",
+      "width": 3840,
+      "height": 2877,
+      "dateTaken": "2025-06-25T17:42:36.000Z"
+    },
+    {
+      "filename": "IMG_9158.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9158.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9158.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T18:03:19.000Z"
+    },
+    {
+      "filename": "IMG_9159.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9159.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9159.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T18:03:32.000Z"
+    },
+    {
+      "filename": "IMG_8680.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_8680.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_8680.jpg",
+      "width": 2880,
+      "height": 3840,
+      "dateTaken": "2025-06-25T18:08:17.000Z"
+    },
+    {
+      "filename": "IMG_9161.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9161.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9161.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T18:39:03.000Z"
+    },
+    {
+      "filename": "IMG_9169.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9169.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9169.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T19:15:18.000Z"
+    },
+    {
+      "filename": "CLK0E4846.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/CLK0E4846.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/CLK0E4846.jpg",
+      "width": 3441,
+      "height": 2581,
+      "dateTaken": "2025-06-25T19:21:16.000Z"
+    },
+    {
+      "filename": "IMG_9175.jpg",
+      "display": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/IMG_9175.jpg",
+      "thumb": "https://pub-5aee0b5c1b134f17a5ec76499f26ce59.r2.dev/parks/glacier-bay/thumbs/IMG_9175.jpg",
+      "width": 3840,
+      "height": 2880,
+      "dateTaken": "2025-06-25T20:44:29.000Z"
+    }
+  ]
 }
