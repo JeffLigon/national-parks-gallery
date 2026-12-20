@@ -1,0 +1,17 @@
+export const visits = [
+  { slug: "grand-canyon", name: "Grand Canyon", location: "Arizona", years: [2013] },
+  { slug: "yellowstone", name: "Yellowstone", location: "Wyoming", years: [2014] },
+  { slug: "grand-teton", name: "Grand Teton", location: "Wyoming", years: [2014] },
+  { slug: "hot-springs", name: "Hot Springs", location: "Arkansas", years: [2016, 2020] },
+  { slug: "rocky-mountain", name: "Rocky Mountain", location: "Colorado", years: [2016], note: "CJ" },
+  { slug: "yosemite", name: "Yosemite", location: "California", years: [2017] },
+  { slug: "guadalupe", name: "Guadalupe Mountains", location: "Texas", years: [2017, 2022] },
+  { slug: "carlsbad-caverns", name: "Carlsbad Caverns", location: "New Mexico", years: [2017, 2022] },
+  { slug: "crater-lake", name: "Crater Lake", location: "Oregon", years: [2018], note: "CJ" },
+  { slug: "smoky-mountains", name: "Great Smoky Mountains", location: "Tennessee", years: [2019], note: "CJ" },
+  { slug: "olympic", name: "Olympic", location: "Washington", years: [2021] },
+  { slug: "virgin-islands", name: "Virgin Islands", location: "U.S. Virgin Islands", years: [2021], note: "CJ" },
+  { slug: "mount-rainier", name: "Mount Rainier", location: "Washington", years: [2022] },
+  { slug: "north-cascades", name: "North Cascades", location: "Washington", years: [2023] },
+  { slug: "glacier-bay", name: "Glacier Bay", location: "Alaska", years: [2025] },
+];

@@ -1,26 +1,180 @@
 ---
+import VisitTable from "../components/VisitTable.astro";
+import { visits } from "../data/visits";
 import Layout from "../layouts/Layout.astro";
 import { R2_BASE } from "../lib/r2.js";
+
+// The order here is the order visitors see. Use a gallery filename from src/data/photos.
+const slides = [
+  ["yosemite", "Yosemite", "California", "P6200256.jpg", "A waterfall framed by pines and Yosemite Valley's granite cliffs"],
+  ["crater-lake", "Crater Lake", "Oregon", "IMG_3809.jpg", "Wizard Island surrounded by deep blue water"],
+  ["grand-canyon", "Grand Canyon", "Arizona", "P8012204.jpg", "A rocky overlook above the layered walls of the Grand Canyon"],
+  ["grand-teton", "Grand Teton", "Wyoming", "P7240317.jpg", "The Tetons rising above a rocky river"],
+  ["mount-rainier", "Mount Rainier", "Washington", "IMG_0014.jpg", "Wildflowers at Mount Rainier National Park"],
+];
 ---
 
 <Layout title="Jeff's National Parks Photo Gallery">
-  <section
-    class="hero"
-  >
-    <div
-      class="hero__image"
-      style={`background-image: url('${R2_BASE}/hero-main.jpg');`}
-    ></div>
-
-    <div class="hero__content">
-      <h1 class="hero__title">Jeff's National Parks Photo Gallery</h1>
-      <p class="hero__subtitle">
-        A collection of moments, landscapes, and memories from the parks I’ve explored.
-      </p>
-
-      <a href="/parks" class="button button--primary">
-        Explore the Parks
-      </a>
+  <section class="slideshow" aria-label="Featured national parks" aria-roledescription="carousel">
+    <h1>Jeff's National Parks Photo Gallery</h1>
+    {slides.map(([slug, name, state, file, alt], i) => (
+      <div class:list={["slide", { current: i === 0 }]} data-park={slug} aria-hidden={i !== 0}>
+        <img src={i === 0 ? `${R2_BASE}/parks/${slug}/${file}` : undefined}
+             data-src={`${R2_BASE}/parks/${slug}/${file}`} alt={alt} />
+        <div class="caption">
+          <span>{state}</span>
+          <h2>{name}</h2>
+        </div>
+      </div>
+    ))}
+    <div class="actions">
+      <a href="/parks/" class="button button--primary">Explore All {visits.length} Parks <span aria-hidden="true">→</span></a>
+      <a class="featured" href={`/parks/${slides[0][0]}/`}>View {slides[0][1]} photos</a>
+    </div>
+    <div class="controls" hidden>
+      <button aria-label="Previous park"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button>
+      <output aria-live="off">01 / {String(slides.length).padStart(2, "0")}</output>
+      <button aria-label="Next park"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button>
+      <button aria-label="Pause slideshow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
     </div>
   </section>
+  <section class="intro container" aria-labelledby="intro-title">
+    <h2 id="intro-title">Our National Park Adventures</h2>
+    <p>Our first national park visit lasted one afternoon. In 2013, we were driving from Colorado to Los Angeles and stopped at the Grand Canyon. We tried to squeeze in as many overlooks as we could before sunset.</p>
+    <p>Since then, we’ve hiked through wildflowers on Mount Rainier, spent our anniversary exploring the beaches of St. John, and watched glaciers from the deck of a ship in Alaska. I built this gallery to share our photos and the stories behind them. I hope you find a park you’d like to visit, too.</p>
+    <a href="/about/">Read Our Story <span aria-hidden="true">→</span></a>
+  </section>
+  <VisitTable />
 </Layout>
+
+<script>
+  const slides = [...document.querySelectorAll<HTMLElement>(".slide")];
+  const featured = document.querySelector<HTMLAnchorElement>(".featured")!;
+  const controls = document.querySelector<HTMLElement>(".controls")!;
+  const [prev, next, toggle] = controls.querySelectorAll("button");
+  const count = controls.querySelector("output")!;
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
+  let current = 0;
+  let playing = !motion.matches;
+  let timer: number;
+  let request = 0;
+
+  function load(index: number) {
+    const image = slides[index].querySelector("img")!;
+    if (!image.src) image.src = image.dataset.src!;
+    return image;
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (playing && !document.hidden) {
+      load((current + 1) % slides.length);
+      timer = window.setTimeout(() => show(1), 8000);
+    }
+  }
+
+  async function show(step: number) {
+    clearTimeout(timer);
+    const token = ++request;
+    for (let offset = 1; offset < slides.length; offset++) {
+      const index = (current + step * offset + slides.length) % slides.length;
+      try { await load(index).decode(); } catch { if (token !== request) return; continue; }
+      if (token !== request) return;
+      const old = slides[current];
+      const active = slides[index];
+      old.classList.remove("current");
+      active.classList.add("current");
+      active.setAttribute("aria-hidden", "false");
+      featured.href = `/parks/${active.dataset.park}/`;
+      featured.textContent = `View ${active.querySelector("h2")!.textContent} photos`;
+      old.setAttribute("aria-hidden", "true");
+      current = index;
+      count.value = String(index + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0");
+      break;
+    }
+    schedule();
+  }
+
+  function setPlaying(value: boolean) {
+    playing = value;
+    request++;
+    toggle.setAttribute("aria-label", playing ? "Pause slideshow" : "Play slideshow");
+    toggle.querySelector("path")!.setAttribute("d", playing ? "M7 5h3v14H7zM14 5h3v14h-3z" : "M7 4l12 8-12 8z");
+    count.setAttribute("aria-live", playing ? "off" : "polite");
+    schedule();
+  }
+  controls.hidden = false;
+  prev.onclick = () => show(-1);
+  next.onclick = () => show(1);
+  toggle.onclick = () => setPlaying(!playing);
+  featured.onfocus = () => setPlaying(false);
+  document.addEventListener("visibilitychange", schedule);
+  motion.onchange = () => setPlaying(!motion.matches);
+  const header = document.querySelector("header")!;
+  new ResizeObserver(() => {
+    controls.parentElement!.style.setProperty("--header", header.offsetHeight + "px");
+  }).observe(header);
+  setPlaying(playing);
+</script>
+
+<style>
+  .intro { max-width: 46rem; padding-top: clamp(1rem, 3svh, 2rem); }
+  .intro h2 {
+    margin: 0 0 .8rem;
+    text-align: center;
+    text-wrap: balance;
+    font: 700 clamp(1.35rem, 3vw, 2rem)/1.3 var(--font-heading);
+    color: var(--color-green);
+  }
+  .intro p { margin: 0 0 1rem; font-size: 1.15rem; line-height: 1.65; }
+  .intro a { color: var(--color-green); font-weight: 600; text-underline-offset: .2em; }
+  .intro a:hover { color: var(--color-blue); }
+
+  .slideshow {
+    position: relative;
+    height: calc((100svh - var(--header, 64px)) * .85);
+    min-height: 26rem;
+    background: #182d28;
+    color: white;
+    overflow: hidden;
+    --edge: clamp(1.5rem, 6vw, 8rem);
+  }
+  h1 { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+  .slide, img, .slide::after { position:absolute; inset:0; width:100%; height:100%; }
+  .slide { opacity:0; pointer-events:none; color:white; text-decoration:none; transition:opacity 1.3s; }
+  .current { opacity:1; z-index:1; pointer-events:auto; }
+  img { object-fit:cover; object-position:50% 45%; }
+  .current img { animation: drift 12s ease-out both; }
+  @keyframes drift { to { transform:scale(1.055); } }
+  .slide::after { content:""; background:linear-gradient(transparent 32%, rgba(5,16,19,.16) 52%, rgba(4,14,17,.86)); }
+  .caption, .actions, .controls { position:absolute; bottom:var(--edge); z-index:2; }
+  .caption { bottom:calc(var(--edge) + 3.5rem); left:var(--edge); text-shadow:0 2px 12px #0007; }
+  .caption span { display:flex; align-items:center; gap:1rem; font-weight:600; text-transform:uppercase; letter-spacing:.24em; font-size:.9rem; }
+  .caption span::before { content:""; width:3rem; height:3px; background:var(--color-gold); }
+  .caption h2 { font:700 clamp(2.4rem,6vw,6rem)/1.16 var(--font-heading); letter-spacing:-.035em; margin:.6rem 0 1rem; }
+  .actions { left:var(--edge); display:flex; align-items:center; gap:1.5rem; font-size:1.1rem; }
+  .actions span { margin-left:.5rem; }
+  .featured { color:white; font-weight:600; text-underline-offset:.3em; text-shadow:0 1px 5px #000; }
+  .featured:hover { color:#ffdc9c; }
+  .controls:not([hidden]) { right:var(--edge); display:flex; align-items:center; gap:.85rem; }
+  button { display:grid; place-items:center; border:1px solid #fffc; background:#0003; border-radius:50%; color:white; width:46px; height:46px; cursor:pointer; }
+  button:hover { background:#fff3; }
+  svg { width:21px; stroke:currentColor; stroke-width:2; }
+  svg:not([fill]) { fill:none; }
+  output { font-variant-numeric:tabular-nums; letter-spacing:.1em; }
+  :focus-visible { outline:3px solid white; outline-offset:-5px; }
+  @media (max-width: 900px) {
+    .actions { bottom:6rem; }
+    .caption { bottom:9.5rem; right:var(--edge); }
+    .controls:not([hidden]) { left:var(--edge); right:auto; bottom:1.6rem; }
+  }
+  @media (max-width: 560px) {
+    .actions { flex-direction:column; align-items:flex-start; gap:.75rem; }
+    .caption { bottom:12rem; }
+    .slide::after { background:linear-gradient(transparent, #041014ee); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .current img { animation:none; }
+    .slide { transition:none; }
+  }
+</style>

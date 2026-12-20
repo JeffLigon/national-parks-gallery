@@ -1,0 +1,38 @@
+---
+import { visits } from "../data/visits";
+---
+
+<section class="container journey" aria-labelledby="journey-title">
+  <h2 id="journey-title">Our Journey Through the Years</h2>
+  <table>
+    <thead><tr><th scope="col" aria-label="Number">#</th><th scope="col">Park</th><th scope="col">Visit years</th></tr></thead>
+    <tbody>
+      {visits.map((visit, index) => (
+        <tr>
+          <td class="visit-number">{index + 1}</td>
+          <th scope="row"><a href={`/parks/${visit.slug}/`}>{visit.name}</a><span class="location">{visit.location}</span></th>
+          <td>{visit.years.join(" & ")}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</section>
+
+<style>
+  .journey { max-width: 48rem; margin-top: 2.5rem; }
+  h2 { font: 700 clamp(1.3rem, 3vw, 1.75rem)/1.35 var(--font-heading); color: var(--color-green); text-align: center; margin-bottom: 1.25rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { text-align: left; padding: .3rem .65rem; }
+  thead { background: var(--color-green); color: white; }
+  tbody th { font-weight: 600; }
+  .visit-number { width: 2.5rem; color: var(--color-green); font-weight: 600; font-variant-numeric: tabular-nums; }
+  tbody tr { border-bottom: 1px solid #d9ddcf; }
+  tbody tr:nth-child(odd) { background: #fffdf6; }
+  td { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  a { color: var(--color-green); text-underline-offset: .16em; }
+  .location { margin-left: .55rem; color: #555f53; font-size: .85em; font-weight: 400; }
+  tbody tr:hover, tbody tr:focus-within { background: #e9eddf; }
+  @media (max-width: 560px) {
+    .location { display: none; }
+  }
+</style>

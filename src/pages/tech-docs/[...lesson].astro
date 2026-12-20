@@ -1,0 +1,104 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import * as astro from "../../../docs/lessons/how-did-we-get-to-astro.md";
+import * as storage from "../../../docs/lessons/object-storage-and-blobs.md";
+import * as jpeg from "../../../docs/lessons/image-compression.md";
+import * as migration from "../../../docs/lessons/r2-migration-architecture.md";
+
+// Only import reviewed, public lessons. The migration plan stays outside the site.
+export function getStaticPaths() {
+  const lessons = [
+    { doc: astro, summary: "Follow a park page from HTML to Astro, then try the CSS gradient experiment." },
+    { doc: storage, summary: "Explore how a photo becomes an object in storage and a blob in Git." },
+    { doc: jpeg, summary: "Compare three JPEG quality settings using the same Yosemite photograph." },
+    { doc: migration, summary: "See how a small JSON file connects the gallery to photos in Cloudflare R2." },
+  ].map(({ doc, summary }) => {
+    const headings = doc.getHeadings();
+    return {
+      slug: doc.file.split("/").pop()!.replace(/\.md$/, ""),
+      title: headings.find(h => h.depth === 1)!.text.replace(/^Lesson: /, ""),
+      sections: headings.filter(h => h.depth === 2),
+      summary, doc,
+    };
+  });
+  return [
+    { params: { lesson: undefined }, props: { lessons, article: undefined } },
+    ...lessons.map(article => ({ params: { lesson: article.slug }, props: { lessons, article } })),
+  ];
+}
+
+const { lessons, article } = Astro.props;
+const url = (slug: string) => `/tech-docs/${slug}/`;
+
+// Preserve external references. Only other reviewed articles have local web URLs.
+// Keep source filenames as reading hints without linking to a private checkout.
+const html = article && (await article.doc.compiledContent())
+  .replaceAll("~/projects/national-parks-gallery-photos/", "photo-staging/")
+  .replace(/\be717725703cf5e427604cc11eb05c5875628ff20\b/g, "e717725…")
+  .replace(/<a href="([^"]+)">([\s\S]*?)<\/a>/g, (link: string, href: string, label: string) => {
+    if (/^(https?:|#)/.test(href)) return link;
+    const other = lessons.find(item => href === item.slug + ".md");
+    if (other) return `<a href="${url(other.slug)}">${label}</a>`;
+    if (href === "../r2-migration.md") return "migration notes (local only)";
+    return label;
+  });
+---
+<Layout noIndex title={article ? article.title + " | Tech Docs" : "Tech Docs | Jeff’s National Parks Gallery"}>
+  <div id="top" class="container reader">
+    <a class="back" href={article ? "/tech-docs/" : "/about/"}>← {article ? "Tech Docs" : "About"}</a>
+    {article ? (
+      <>
+        <details>
+          <summary>On this page</summary>
+          <ol>{article.sections.map(h => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+        <article set:html={html} />
+        <nav><a href="/tech-docs/">← All lessons</a><a href="#top">Back to top ↑</a></nav>
+      </>
+    ) : (
+      <>
+        <h1>Tech Docs</h1>
+        <p>Field notes on building the National Parks Gallery.</p>
+        <ol class="library">
+          {lessons.map((item, index) => (
+            <li>
+              <a href={url(item.slug)}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div><h2>{item.title}</h2><p>{item.summary}</p></div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+  </div>
+</Layout>
+
+<style>
+  .reader { max-width: 50rem; padding-block: 2rem 4rem; font-size: 1.12rem; line-height: 1.7; overflow-wrap: anywhere; }
+  .reader :global(a) { color: var(--color-green); text-underline-offset: .18em; }
+  .reader :global(a:hover) { color: var(--color-blue); }
+  .back, nav { font-weight: 600; }
+  .reader :global(:is(h1,h2,h3)) { color: var(--color-green); font-family: var(--font-heading); line-height: 1.35; scroll-margin-top: 9rem; }
+  .reader :global(h1) { font-size: clamp(1.65rem, 4vw, 2.35rem); margin: 1.3rem 0 .4rem; }
+  .reader :global(h2) { font-size: 1.4rem; margin: 2rem 0 .65rem; }
+  .library { list-style: none; padding: 0; margin-top: 2rem; }
+  .library li, nav { border-top: 1px solid #cec9b9; }
+  .library a { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; padding: 1.3rem 0; text-decoration: none; }
+  .library a:hover h2 { text-decoration: underline; }
+  .library span { font-weight: 600; color: #875914; }
+  .library h2 { margin: 0; font-size: 1.2rem; }
+  .library p { color: #46534c; margin: .35rem 0 0; font-size: 1rem; }
+  details { margin: 1rem 0; border-left: 3px solid var(--color-gold); padding-left: 1rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  article :global(pre), article :global(table) { display: block; overflow-x: auto; font-size: .95rem; }
+  article :global(pre) { padding: 1rem; border-radius: .55rem; line-height: 1.55; }
+  article :global(:not(pre) > code) { background: var(--color-bg-alt); padding: .1em .25em; font-size: .88em; }
+  article :global(table) { border-collapse: collapse; }
+  article :global(:is(td,th)) { text-align: left; padding: .5rem; border: 1px solid #cbc9ba; vertical-align: top; }
+  article :global(th) { background: var(--color-green); color: white; }
+  article :global(blockquote) { margin-inline: 0; border-left: 3px solid var(--color-gold); padding-left: 1rem; }
+  article :global(hr) { margin: 2rem 0; border: none; border-top: 1px solid #cec9b9; }
+  nav { display: flex; flex-wrap: wrap; justify-content: space-between; margin-top: 2rem; padding-top: 1rem; }
+</style>

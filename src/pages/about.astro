@@ -1,25 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { visits } from "../data/visits";
 
-
-
-const visits = [
-  { slug: "grand-canyon", name: "Grand Canyon", location: "Arizona", years: [2013] },
-  { slug: "yellowstone", name: "Yellowstone", location: "Wyoming", years: [2014] },
-  { slug: "grand-teton", name: "Grand Teton", location: "Wyoming", years: [2014] },
-  { slug: "hot-springs", name: "Hot Springs", location: "Arkansas", years: [2016, 2020] },
-  { slug: "rocky-mountain", name: "Rocky Mountain", location: "Colorado", years: [2016], note: "CJ" },
-  { slug: "yosemite", name: "Yosemite", location: "California", years: [2017] },
-  { slug: "guadalupe", name: "Guadalupe Mountains", location: "Texas", years: [2017, 2022] },
-  { slug: "carlsbad-caverns", name: "Carlsbad Caverns", location: "New Mexico", years: [2017, 2022] },
-  { slug: "crater-lake", name: "Crater Lake", location: "Oregon", years: [2018], note: "CJ" },
-  { slug: "smoky-mountains", name: "Great Smoky Mountains", location: "Tennessee", years: [2019], note: "CJ" },
-  { slug: "olympic", name: "Olympic", location: "Washington", years: [2021] },
-  { slug: "virgin-islands", name: "Virgin Islands", location: "U.S. Virgin Islands", years: [2021], note: "CJ" },
-  { slug: "mount-rainier", name: "Mount Rainier", location: "Washington", years: [2022] },
-  { slug: "north-cascades", name: "North Cascades", location: "Washington", years: [2023] },
-  { slug: "glacier-bay", name: "Glacier Bay", location: "Alaska", years: [2025] },
-];
 const manifests = import.meta.glob<{ default: { hero: string | null; photos: { filename: string; thumb: string }[] } }>(
   "../data/photos/*.json",
   { eager: true },
@@ -36,7 +18,7 @@ const signFiles: Record<string, string[]> = {
   olympic: ["IMG_4444.jpg"],
 };
 const galleryFor = (slug: string) => manifests[`../data/photos/${slug}.json`]?.default;
-const signPhoto = (slug: string, filename: string) => {
+const photoUrl = (slug: string, filename: string) => {
   const photo = galleryFor(slug)?.photos.find((entry) => entry.filename === filename);
   if (!photo) throw new Error(`Missing About photo: ${slug}/${filename}`);
   return photo.thumb;
@@ -44,20 +26,22 @@ const signPhoto = (slug: string, filename: string) => {
 
 const primaryPhotos = visits.flatMap(({ slug }) => {
   const filename = signFiles[slug]?.[0];
-  const src = filename ? signPhoto(slug, filename) : galleryFor(slug)?.hero;
+  const src = filename ? photoUrl(slug, filename) : galleryFor(slug)?.hero;
   return src ? [src] : [];
 });
 const extraSigns = visits.flatMap(({ slug }) =>
-  (signFiles[slug]?.slice(1) ?? []).map((filename) => signPhoto(slug, filename)),
+  (signFiles[slug]?.slice(1) ?? []).map((filename) => photoUrl(slug, filename)),
 );
 const snapshots = [...primaryPhotos, ...extraSigns].slice(0, 15);
----
 
-<Layout title="About Jeff | National Parks Gallery">
-  <section class="container about">
+const photoCount = visits.reduce((sum, { slug }) => sum + (galleryFor(slug)?.photos.length ?? 0), 0);
+const years = visits.flatMap(visit => visit.years);
+---
+<Layout title="About Our Adventures | Jeff's National Parks Gallery">
+  <div class="container about">
     <header class="about-intro">
-    <div><h1>About this gallery</h1>
-    <p>Hi, I’m Jeff Ligon. This site brings together my photos and stories from visits to U.S. national parks.</p></div>
+      <h1>About Our Adventures</h1>
+      <p>{visits.length} National Parks · {photoCount} Photographs · {Math.min(...years)}–{Math.max(...years)}</p>
       <div class="photo-pile" aria-hidden="true">
         {[snapshots.slice(0, 8), snapshots.slice(8)].map((row) => (
           <div class="snapshots" style={`--photo-count: ${row.length}`}>
@@ -67,49 +51,118 @@ const snapshots = [...primaryPhotos, ...extraSigns].slice(0, 15);
       </div>
     </header>
 
-    <h2>Parks I’ve visited <span>({visits.length})</span></h2>
-    <table>
-      <thead><tr><th scope="col" aria-label="Number">#</th><th scope="col">Park</th><th scope="col">Visit years</th></tr></thead>
-      <tbody>
-        {visits.map((visit, index) => (
-          <tr>
-            <td class="visit-number">{index + 1}</td>
-            <th scope="row"><a href={`/parks/${visit.slug}/`}>{visit.name}</a><span class="location">{visit.location}</span></th>
-            <td>{visit.years.join(" & ")}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </section>
+    <article>
+      <section>
+        <h2>How it all started</h2>
+        <p>Our first national park visit was almost like something out of the movie <em>Vacation</em>, where the Griswolds get out of the car, take a quick look at the <a href="/parks/grand-canyon/">Grand Canyon</a>, get back in the car and keep going.</p>
+        <p>It was 2013, and we were driving from Colorado to Los Angeles. We only had one afternoon at the Grand Canyon, so we drove to as many lookout points as we could before the sun went down.</p>
+        <figure>
+          <img src={photoUrl("grand-canyon", "P8012242.jpg")} alt="Two kids pointing out across the Grand Canyon" />
+          <figcaption>Grand Canyon, Arizona · 2013</figcaption>
+        </figure>
+        <p>The following year, we took what I consider our first “real” national park vacation. We spent a week in Jackson Hole, Wyoming, exploring <a href="/parks/yellowstone/">Yellowstone</a> and <a href="/parks/grand-teton/">Grand Teton</a>, including a day touring Jenny Lake. Yellowstone is just a magical place and is still one of my top three national parks.</p>
+      </section>
+
+      <section>
+        <h2>It’s hard to pick a favorite</h2>
+        <p>Well, maybe it isn’t that hard. <a href="/parks/yosemite/">Yosemite</a> is probably my favorite national park.</p>
+        <p>When you first drive into Yosemite Valley, the words “awe-inspiring” come to mind. I think this might actually be where that expression was invented. Everywhere you look there’s a magnificent stone face, a giant waterfall, a beautiful valley or a mountain stream.</p>
+        <figure>
+          <img loading="lazy" src={photoUrl("yosemite", "IMG_8335.jpg")} width="3840" height="2880" alt="A waterfall plunging over a granite ledge beside a dense stand of pines" />
+          <figcaption>Yosemite National Park, California · 2017</figcaption>
+        </figure>
+        <p><a href="/parks/mount-rainier/">Mount Rainier</a> comes in a close second for scenery, but the Skyline Trail there is probably my favorite hike of all time. In one six-mile loop you’ve got mountains, wildflowers, waterfalls, rivers, glaciers, wildlife, big blue skies and even snow to navigate in the middle of summer. It had it all!</p>
+        <figure>
+          <img loading="lazy" src={photoUrl("mount-rainier", "DSC0E8239.jpg")} width="3840" height="2882" alt="Hikers with arms outstretched below snow-covered Mount Rainier" />
+          <figcaption>Skyline Trail, Mount Rainier, Washington · 2022</figcaption>
+        </figure>
+        <p>And in the interest of giving an honest review, <a href="/parks/hot-springs/">Hot Springs National Park</a> in Arkansas would probably come in last on my list.</p>
+      </section>
+
+      <section>
+        <h2>Some trips are about who you’re with</h2>
+        <p>I’ve been fortunate enough to experience these parks with family and friends.</p>
+        <p>I visited <a href="/parks/guadalupe/">Guadalupe Mountains National Park</a> twice with my kids, first on a Boy Scout trip with Brady in 2017 and then on a spring break backpacking trip with Rachel in 2022. Both trips included a visit to nearby <a href="/parks/carlsbad-caverns/">Carlsbad Caverns</a>, making it a pretty spectacular two-for-one deal.</p>
+        <div class="pair">
+          <figure>
+            <img loading="lazy" src={photoUrl("guadalupe", "PA080074.jpg")} alt="Two hikers smiling with the mountains behind them" />
+            <figcaption>Boy Scout trip · 2017</figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src={photoUrl("guadalupe", "IMG_7667.jpg")} alt="A backpacking selfie on the trail in the Guadalupe Mountains" />
+            <figcaption>Spring break · 2022</figcaption>
+          </figure>
+        </div>
+        <p>A visit with friends in Knoxville gave Candace and me an opportunity to hike alongside a beautiful river in the <a href="/parks/smoky-mountains/">Great Smoky Mountains</a> in the fall. A long weekend in Denver gave us an opportunity to explore <a href="/parks/rocky-mountain/">Rocky Mountain National Park</a>, followed by drinks at the Stanley Hotel, made famous by <em>The Shining</em>.</p>
+      </section>
+
+      <section>
+        <h2>From rainforests to tropical islands</h2>
+        <p>One of the things I love about our national parks is how completely different they can be.</p>
+        <p>For three consecutive years, we visited the national parks of Washington State. We explored the lush rainforests and chilly Pacific beaches of <a href="/parks/olympic/">Olympic</a>, the spectacular mountain scenery of <a href="/parks/mount-rainier/">Mount Rainier</a> and the incredible blue-green waters of Diablo Lake in <a href="/parks/north-cascades/">North Cascades</a>.</p>
+        <p>At the other extreme, Candace and I spent an anniversary vacation in <a href="/parks/virgin-islands/">Virgin Islands National Park</a>. We rented a house overlooking Coral Bay on St. John and spent our days deciding which hike and which beach to visit. Load everything into the Jeep and off you go. I can’t think of a better place for a couples vacation!</p>
+        <figure>
+          <img loading="lazy" src={photoUrl("virgin-islands", "IMG_6212.jpg")} width="3840" height="2880" alt="Jeff and Candace on a white sand beach with sailboats in the bay" />
+          <figcaption>St. John, U.S. Virgin Islands · 2021</figcaption>
+        </figure>
+        <p>Of course, Mother Nature doesn’t always cooperate. At <a href="/parks/crater-lake/">Crater Lake</a>, wildfire smoke obscured the entire park on the one full day we’d planned to spend hiking. Fortunately, we had some clear weather before and after that day to appreciate just how incredibly blue that water is.</p>
+        <figure>
+          <img loading="lazy" src={photoUrl("crater-lake", "IMG_3807.jpg")} alt="A selfie at the rim with Wizard Island and the blue lake behind us" />
+          <figcaption>Crater Lake, Oregon · 2018</figcaption>
+        </figure>
+        <p>Our most recent addition was <a href="/parks/glacier-bay/">Glacier Bay National Park</a> in Alaska, which we visited aboard a cruise ship in 2025. The park rangers actually boarded the ship and set up a little national park visitor experience onboard, complete with a gift shop! It was cloudy and rainy, but still beautiful in its own way.</p>
+      </section>
+
+      <section>
+        <h2>The pictures don’t do it justice</h2>
+        <p>You’ll probably notice that I say this quite a few times throughout these galleries.</p>
+        <p>Whether it’s the scale of Yosemite Valley, the brilliant blue water of Crater Lake, the underground formations of Carlsbad Caverns or the scenery along the Skyline Trail, there are some things a camera just can’t capture the way you experience them in person.</p>
+        <p><em>But that certainly hasn’t stopped me from trying!</em></p>
+        <figure>
+          <img loading="lazy" src={photoUrl("yellowstone", "P7250528.jpg")} width="3840" height="2880" alt="A waterfall framed by steep canyon walls and evergreens in Yellowstone" />
+          <figcaption>Yellowstone National Park, Wyoming · 2014</figcaption>
+        </figure>
+        <p>I put this collection together to preserve those memories, share them with family and friends, and hopefully inspire someone else to get out and explore these incredible places.</p>
+      </section>
+    </article>
+    <div class="explore"><a class="button button--primary" href="/parks/">Explore All {visits.length} Parks →</a></div>
+    <div class="credit"><a href="/tech-docs/" title="Tech Docs" aria-label="Powered by ASTRO — Tech Docs">Powered by ASTRO</a></div>
+  </div>
 </Layout>
 
 <style>
-  .about { max-width: 48rem; padding-block: 2rem; }
-  h1, h2 { color: var(--color-green); font-family: var(--font-heading); }
-  h1 { margin: 0 0 .5rem; font-size: clamp(1.65rem, 5vw, 2.1rem); }
-  p { margin: 0 0 1.4rem; }
-  h2 { margin: 0 0 .55rem; font-size: 1.15rem; }
-  h2 span { font-family: var(--font-body); font-weight: 400; }
-  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
-  th, td { text-align: left; padding: .3rem .65rem; }
-  thead { background: var(--color-green); color: white; }
-  tbody th { font-weight: 600; }
-  .visit-number { width: 2.5rem; color: var(--color-green); font-weight: 600; font-variant-numeric: tabular-nums; }
-  tbody tr { border-bottom: 1px solid #d9ddcf; }
-  tbody tr:nth-child(odd) { background: #fffdf6; }
-  td { white-space: nowrap; font-variant-numeric: tabular-nums; }
-  a { color: var(--color-green); text-underline-offset: .16em; }
-  .location { margin-left: .55rem; color: #555f53; font-size: .85em; font-weight: 400; }
-  .about-intro { display: block; padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px dashed #aeb8a6; }
-  .about-intro p { margin: 0; }
+  .credit { display: flex; justify-content: center; margin-top: .35rem; }
+  .credit a { white-space: nowrap; padding: .5rem .75rem; font-size: .5625rem; color: #586657; text-decoration: none; }
+  .credit a:is(:hover, :focus-visible) { color: var(--color-green); text-decoration: underline; }
+  .about { max-width: 47rem; padding-block: 2.5rem 1rem; }
+  .about-intro, .explore { text-align: center; }
+  h1, h2 { color: var(--color-green); font-family: var(--font-heading); line-height: 1.3; text-wrap: balance; }
+  h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 2.65rem); }
+  .about-intro p { color: #52614f; margin: .6rem 0 1.65rem; font-weight: 600; }
   .photo-pile { margin-top: .9rem; padding: .45rem .55rem; width: min(68rem, calc(100vw - 4rem)); margin-inline: calc((100% - min(68rem, 100vw - 4rem)) / 2); }
   .snapshots { display: flex;  }
   .snapshots + .snapshots { margin: -.45rem 0 0 1.1rem; }
   .snapshots img { width: min(138px, 20%); flex: none; height: auto; aspect-ratio: 138 / 108; object-fit: cover; background: #fffdf6; border: 4px solid #fffdf6; box-shadow: 0 3px 9px #273d2833; transform: rotate(-7deg); }
   .snapshots img + img { margin-left: min(-.375rem, calc((100% - var(--photo-count) * min(138px, 20%)) / (var(--photo-count) - 1))); }
   .snapshots img:nth-child(even) { transform: rotate(7deg); }
-  tbody tr:hover, tbody tr:focus-within { background: #e9eddf; }
+  article { margin: 2.6rem auto 1.8rem; font-size: 1.15rem; line-height: 1.7; }
+  article a { color: var(--color-green); font-weight: 600; text-underline-offset: .18em; text-decoration-color: var(--color-gold); }
+  article a:hover { color: var(--color-blue); text-decoration-color: currentColor; }
+  section + section { margin-top: 2.6rem; }
+  h2 { margin: 0 0 .9rem; font-size: clamp(1.5rem, 3vw, 1.9rem); }
+  article p { margin: 0 0 1rem; }
+  figure { margin: 1.6rem 0; }
+  figure img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--radius-md); }
+  figure img[width] { aspect-ratio: auto; height: auto; }
+  figcaption { margin-top: .45rem; font-size: .925rem; color: #52614f; text-align: center; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.6rem 0; }
+  .pair figure { margin: 0; }
+  .pair img { aspect-ratio: 4 / 3; }
   @media (max-width: 560px) {
-    .location { display: none; }
+    .about { padding-inline: 1.1rem; }
+    .about-intro p { font-size: .9rem; }
+    .pair { grid-template-columns: 1fr; }
+    figure img { aspect-ratio: 4 / 3; }
+    .snapshots img { border-width: 2px; }
   }
 </style>

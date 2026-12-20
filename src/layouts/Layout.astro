@@ -8,6 +8,7 @@ const { title = "Jeff's National Parks Photo Gallery" } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {Astro.props.noIndex && <meta name="robots" content="noindex, nofollow" />}
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
