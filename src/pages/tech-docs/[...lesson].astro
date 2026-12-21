@@ -2,6 +2,8 @@
 import Layout from "../../layouts/Layout.astro";
 import * as astro from "../../../docs/lessons/how-did-we-get-to-astro.md";
 import * as slideshow from "../../../docs/lessons/how-the-slideshow-works.md";
+import * as parkMap from "../../../docs/lessons/from-visits-to-a-map.md";
+import * as maintenance from "../../../docs/lessons/adding-a-park.md";
 import * as storage from "../../../docs/lessons/object-storage-and-blobs.md";
 import * as jpeg from "../../../docs/lessons/image-compression.md";
 import * as migration from "../../../docs/lessons/r2-migration-architecture.md";
@@ -10,10 +12,12 @@ import * as migration from "../../../docs/lessons/r2-migration-architecture.md";
 export function getStaticPaths() {
   const lessons = [
     { doc: astro, summary: "Follow a park page from HTML to Astro, then try the CSS gradient experiment." },
-    { doc: slideshow, summary: "Pause the homepage, watch JavaScript change the page and try filtering park data in Firefox." },
     { doc: storage, summary: "Explore how a photo becomes an object in storage and a blob in Git." },
-    { doc: jpeg, summary: "Compare three JPEG quality settings using the same Yosemite photograph." },
     { doc: migration, summary: "See how a small JSON file connects the gallery to photos in Cloudflare R2." },
+    { doc: jpeg, summary: "Compare three JPEG quality settings using the same Yosemite photograph." },
+    { doc: slideshow, summary: "Pause the homepage, watch JavaScript change the page and try filtering park data in Firefox." },
+    { doc: parkMap, summary: "Connect park locations to galleries and inspect the map filter in Firefox." },
+    { doc: maintenance, summary: "Prepare a new gallery, connect it to the map and verify it after publication." },
   ].map(({ doc, summary }) => {
     const headings = doc.getHeadings();
     return {

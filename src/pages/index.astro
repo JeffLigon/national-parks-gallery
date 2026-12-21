@@ -1,5 +1,6 @@
 ---
 import VisitTable from "../components/VisitTable.astro";
+import TravelMap from "../components/TravelMap.astro";
 import { visits } from "../data/visits";
 import Layout from "../layouts/Layout.astro";
 import { R2_BASE } from "../lib/r2.js";
@@ -44,6 +45,7 @@ const slides = [
     <p>Since then, we’ve hiked through wildflowers on Mount Rainier, spent our anniversary exploring the beaches of St. John, and watched glaciers from the deck of a ship in Alaska. I built this gallery to share our photos and the stories behind them. I hope you find a park you’d like to visit, too.</p>
     <a href="/about/">Read Our Story <span aria-hidden="true">→</span></a>
   </section>
+  <TravelMap />
   <VisitTable />
 </Layout>
 

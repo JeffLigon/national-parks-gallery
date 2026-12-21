@@ -60,7 +60,7 @@ Narrow the window and watch the controls move. CSS media queries handle those la
 The shared list in `src/data/visits.ts` has one record per park. The homepage uses its length for the gold button. The visit table turns each record into a row. About uses two other array operations.
 
 - **flatMap** gathers the year lists into one sequence. Hot Springs contributes both 2016 and 2020 while remaining one park.
-- **reduce** starts at zero and adds each gallery’s photo count to a running total. That’s where the number of photographs comes from. A count-up effect would only change how that total appears.
+- **reduce** starts at zero and adds each gallery’s photo count to a running total. That’s where the number of photographs comes from.
 
 Try this Phase 6 exercise in the Firefox Console. These three sample records use the same structure as the visit list.
 

@@ -1,0 +1,125 @@
+---
+import { geoAlbersUsa, geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import atlas from "us-atlas/states-10m.json";
+import { parkLocations } from "../data/parkLocations";
+import { visits } from "../data/visits";
+
+const galleries = import.meta.glob<{ photos: unknown[] }>("../data/photos/*.json", {
+  eager: true, import: "default",
+});
+const photoCount = visits.reduce((total, { slug }) =>
+  total + galleries[`../data/photos/${slug}.json`].photos.length, 0);
+const years = visits.flatMap(visit => visit.years);
+
+// Draw the geography once, while Astro builds the site.
+const states = feature(atlas, atlas.objects.states).features.filter(s => Number(s.id) <= 56);
+const project = geoAlbersUsa().fitExtent([[16,16],[884,536]], {type:"FeatureCollection",features:states});
+const path = geoPath(project);
+const parks = parkLocations.map(({name, lon, lat}) => {
+  const visit = visits.find(v => v.name === name);
+  const xy = project([lon, lat]);
+  if (!xy && !["American Samoa", "Virgin Islands"].includes(name)) throw Error("Missing location for " + name);
+  return {name, visit, xy};
+});
+if (parks.filter(p => p.visit).length !== visits.length) throw Error("Check visit names against parkLocations.ts");
+// Separate close markers slightly at national scale, keeping the original coordinates intact.
+const placed: number[][] = [];
+for (const {xy} of parks) {
+  if (!xy) continue;
+  const [x,y] = xy;
+  for (let i = 1; placed.some(([a,b]) => Math.hypot(xy[0]-a,xy[1]-b)<18); i++) {
+    xy[0] = x + Math.cos(i*2.4)*3*Math.sqrt(i);
+    xy[1] = y + Math.sin(i*2.4)*3*Math.sqrt(i);
+  }
+  placed.push(xy);
+}
+---
+<section class="container travels" id="travels" aria-label="Our travels">
+  <div class="totals">
+    <div><strong>{visits.length}</strong>Parks visited</div>
+    <div><strong>{photoCount}</strong>Photographs</div>
+    <div><strong>{Math.max(...years) - Math.min(...years)}</strong>Years of travel</div>
+  </div>
+  <div class="explore" hidden>
+    <h2>Where We’ve Been</h2>
+    <div class="modes">
+      <button aria-pressed="true">● Visited ({visits.length})</button>
+      <button aria-pressed="false">○ All {parks.length} parks</button>
+    </div>
+    <div class="chart">
+      <svg viewBox="0 0 900 552" aria-hidden="true">
+        {states.map(state => <path d={path(state)} />)}
+      </svg>
+      {parks.filter(p => p.xy).map(({name,visit,xy}) =>
+        <button class:list={["dot", {unvisited: !visit}]} data-name={name} hidden={!visit} aria-label={name} title={name}
+          style={`left:${xy![0]/9}%;top:${xy![1]/5.52}%`}></button>)}
+    </div>
+    <div class="islands">
+      {parks.filter(p => !p.xy).map(({name,visit}) =>
+        <button data-name={name} hidden={!visit}>{visit ? "●" : "○"} {name}</button>)}
+    </div>
+    <div class="detail">
+      <select aria-label="Choose a park">
+        {parks.map(({name,visit}) => <option hidden={!visit} value={name}
+          data-slug={visit?.slug} data-years={visit?.years.join(" & ")} selected={name==="Mount Rainier"}>{name}</option>)}
+      </select>
+      <div aria-live="polite"><span></span> <a>View gallery →</a></div>
+    </div>
+  </div>
+</section>
+<script>
+  const root = document.querySelector<HTMLElement>("#travels")!;
+  const map = root.querySelector<HTMLElement>(".explore")!;
+  const picker = map.querySelector("select")!;
+  const pins = [...map.querySelectorAll<HTMLButtonElement>("[data-name]")];
+  const modes = map.querySelectorAll<HTMLButtonElement>(".modes button");
+  const link = map.querySelector("a")!;
+  function selectPark(name: string) {
+    picker.value = name;
+    const {slug, years} = picker.selectedOptions[0].dataset;
+    map.querySelector("span")!.textContent = years ? "Visited in " + years : "Not yet visited";
+    link.hidden = !slug;
+    if (slug) link.href = "/parks/" + slug + "/";
+    else link.removeAttribute("href");
+    pins.forEach(pin => pin.setAttribute("aria-pressed", String(pin.dataset.name === name)));
+  }
+  for (const pin of pins) {
+    const choose = () => selectPark(pin.dataset.name!);
+    pin.onclick = choose;
+  }
+  picker.onchange = () => selectPark(picker.value);
+  modes.forEach((button,index) => button.onclick = () => {
+    modes.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    for (const option of picker.options) {
+      option.hidden = option.disabled = index === 0 && !option.dataset.slug;
+      pins.find(pin => pin.dataset.name === option.value)!.hidden = option.hidden;
+    }
+    selectPark(picker.selectedOptions[0]?.hidden ? "Mount Rainier" : picker.value);
+  });
+  selectPark(picker.value);
+  map.hidden = false;
+</script>
+<style>
+  .travels { max-width:48rem; margin-top:1.5rem; scroll-margin-top:6rem; color:var(--color-green); text-align:center }
+  .travels [hidden] { display:none }
+  select,button { cursor:pointer }
+  .totals { display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #ccd1c2;padding:1rem 0;font-size:clamp(.8rem,2vw,1rem) }
+  .totals div+div { border-left:1px solid #ccd1c2 }
+  .totals strong { display:block;font:700 clamp(1.65rem,4vw,2.4rem)/1.3 var(--font-heading);font-variant-numeric:tabular-nums }
+  h2 { font:700 clamp(1.3rem,3vw,1.75rem)/1.35 var(--font-heading);margin:2rem 0 1rem }
+  button,select { border:1px solid #99ab95;color:inherit;background:transparent;border-radius:2rem;padding:.45rem .9rem;font:600 1rem var(--font-body);max-width:100% }
+  .modes,.detail,.islands { display:flex;justify-content:center;align-items:center;gap:.6rem;flex-wrap:wrap }
+  button[aria-pressed=true] { background:var(--color-green);color:white }
+  .chart { position:relative;margin:.75rem auto 0 }
+  svg { display:block;width:100%;fill:#d6dfcc;stroke:var(--color-bg);stroke-width:1.6 }
+  .dot { position:absolute;transform:translate(-50%,-50%);width:2%;padding:0;aspect-ratio:1;border:0;display:grid;place-items:center }
+  .dot[aria-pressed] { background:transparent }
+  .dot::before { content:"";width:85%;aspect-ratio:1;border-radius:50%;background:var(--color-green);box-shadow:0 0 0 1px white }
+  .dot.unvisited::before { background:var(--color-bg);box-shadow:inset 0 0 0 1.4px #667461;width:70% }
+  .dot[aria-pressed=true]::before { background:var(--color-gold);box-shadow:0 0 0 2px var(--color-green) }
+  .islands button { font-size:.93rem }
+  .detail { margin:1rem 0 .45rem;padding:1rem;background:#fffdf6;border-radius:12px;gap:1rem }
+  a { color:inherit;font-weight:700;margin-left:.5rem }
+  @media(max-width:540px){.travels{padding:0 .75rem}.dot{width:2.6%}.detail{gap:.5rem}.modes button{font-size:.92rem}}
+</style>
